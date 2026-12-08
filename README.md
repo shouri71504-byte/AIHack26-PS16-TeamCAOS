@@ -8,5 +8,5 @@ An end-to-end 1D-CNN arrhythmia detection, 1D Grad-CAM explainability, and clini
 - **YShabarishkumar** ([@YShabarishkumar](https://github.com/YShabarishkumar))
 - **sathyatalari2007** ([@sathyatalari2007](https://github.com/sathyatalari2007))
 - **Alfaid Shaik** ([@alfaidshaik](https://github.com/alfaidshaik))
-- 
+ 
   
