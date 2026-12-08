@@ -1,0 +1,7 @@
+{
+  "best_checkpoint": "checkpoints\\best_ecg_cnn.pt",
+  "test_macro_f1": 0.27126543915519064,
+  "test_v_sensitivity": 0.8990683229813664,
+  "false_alerts_per_patient_day": 471.7701038396522,
+  "cpu_1h_inference_sec": 0.5702225999993971
+}

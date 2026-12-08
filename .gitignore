@@ -1,0 +1,8 @@
+venv/
+.venv/
+__pycache__/
+*.pyc
+data/mitdb/
+*.npy
+*.npz
+.DS_Store
